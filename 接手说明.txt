@@ -1,0 +1,34 @@
+MapMaker 2.4    |    局部明暗和临时接手
+
+在解压目录中启动 MapMaker.exe。命令行示例需先进入该目录。
+
+使用方法
+1. 在「输出」页使用「完整渲染」。先确认取景，建议锁定相机。
+2. 点顶部「允许接手」。锁定时自动切到最终相机，避免把自由观察视角当成出图视角。正射 GeoTIFF 仍以整幅北向视图为准。
+3. 可选「框选区域」，在地图上按住左键拖出椭圆。框线不会导出。
+4. 在你电脑上有本地操作能力的 Codex 对话里说明要求，例如“请用 MapMaker 接手把框里调暗半档，保持山脊和其他区域不动”。按钮本身不会发消息或自动调用模型。
+5. 调整后按住「按住对比」核对上一笔。可点「撤销接手调整」或 Ctrl + Z。点击「停止接手」关闭。关闭后效果保留，Ctrl + S 保存工程，Ctrl + P 存预设。
+
+使用范围
+接手默认关闭，每次 15 分钟。结束、换图或关闭应用会断开。可在主窗口按 Esc 退出，正在框选时首次 Esc 先退出框选。
+允许同一 Windows 用户的本地程序读取地图预览和照明参数、修改现有灯光、阴影补光、局部明暗和全图山体圆滑。只在需要时开启。通道不提供桌面操作、相机修改、文件打开、导出或脚本执行功能。
+应用不会自行上传图像。你在对话里要求查看时，助手会读取地图预览图。控制工具将 JPEG 暂存到当前用户临时目录。
+选框是画面坐标，不绑定地形对象。调整后换构图时请检查位置。「光照」页可以单独编辑和删除每个区域。
+局部明暗是带羽化的出图后处理，支持完整渲染的 PNG 和 GeoTIFF。已经纯白的过曝细节需要通过调灯或全局曝光恢复。
+如果在新对话里使用，可以告诉助手“请按 .\接手说明.txt 的本机控制接口操作 MapMaker”。
+
+本机控制接口
+仅在用户明确开启接手并提出要求后调用。Windows 本机命名管道需要同一登录用户的普通桌面权限。先读取预览，查看返回的临时图像及 revision，调整后重新查看和核对。用完移除本次命令产生的临时预览文件。
+python -X utf8 ".\control.py" preview
+python -X utf8 ".\control.py" get
+python -X utf8 ".\control.py" adjust --rev REV --selected -0.5
+python -X utf8 ".\control.py" adjust --rev REV --zone 0.25 0.25 0.15 0.12 -0.35 0.8
+python -X utf8 ".\control.py" adjust --rev REV --set expo=0.96 ambient=0.5
+python -X utf8 ".\control.py" adjust --rev REV --lamp 1 energy=0.4
+python -X utf8 ".\control.py" undo --rev REV
+REV 必须换成刚才读取的版本号。灯序号从 1 开始。区域依次为中心横坐标、中心纵坐标、水平半径、垂直半径、亮度档数、边缘柔度。坐标以预览图左上为原点，宽高分别归一化为 1。请优先使用用户的 selection。
+
+全图山体圆滑范围为 0 到 100，示例命令为 python -X utf8 ".\control.py" adjust --rev REV --set rounding=20
+
+阴影补光范围为 0 到 100，示例命令为 python -X utf8 ".\control.py" adjust --rev REV --set shadow_fill=30
+

@@ -1,0 +1,9 @@
+MapMaker 2.6.3 · Windows 64 位
+
+1. 先完整解压。启动 MapMaker.exe，打开合成山地示例或导入自己的 DEM。请保留 _internal 文件夹。
+2. 要用制图助手，请安装好 Codex，再双击 Install-Skill.cmd。重启 Codex，打开项目目录，输入以下示例。
+
+$mapmaker-atlas 帮我做一张地形图。我来选范围、定配色和摆镜头，你来处理数据和排版。先给我看范围和资料小样。
+
+请把软件解压目录也告诉助手。投影工具已内置。制图数据、ArcGIS Pro 和 Illustrator 需自行准备。
+详细说明见 README.md。

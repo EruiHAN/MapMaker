@@ -1,0 +1,4 @@
+interface:
+  display_name: "地形地图协作制图"
+  short_description: "从地图范围、地形设色和镜头确认到透视矢量、标注复刻与独立印刷交稿"
+  default_prompt: "请用 $mapmaker-atlas 带我做一套地形地图，从已有资料接着做，在需要我定配色、镜头或校样时再交给我。"

@@ -1,0 +1,4 @@
+* -text
+*.tif binary
+*.ico binary
+*.cmd text eol=crlf

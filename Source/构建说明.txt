@@ -1,0 +1,10 @@
+MapMaker 源码
+使用 Windows x64 和 Python 3.12，在本目录中操作。依赖版本在 requirements.txt。
+python -m venv env
+.\env\Scripts\python.exe -m pip install -r requirements.txt
+.\env\Scripts\python.exe src\main.py
+.\env\Scripts\python.exe -m PyInstaller MapMaker.spec
+
+程序打包后在 dist\MapMaker 下，完整保留 _internal 目录。MapMaker.exe --check 会执行离屏测试并将结果写入 Workspace\check.json。
+src\main.py 包含桌面程序、事件和任务队列。widgets.py 控制视图及交互。params.py 定义参数。dataio.py 读写栅格和预设。render.py 包含 GPU 着色器与分块渲染器。
+Demo.tif 为数学合成测试地形，不代表真实地理。仓库根目录的 skills 文件夹须保留以便一同构建投影工具。

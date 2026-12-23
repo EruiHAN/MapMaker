@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 905" width="960" height="905" role="img" aria-labelledby="title"><title id="title">用户与 Agent 如何接力</title>
+<g font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif">
+<rect x="0" y="0" width="960" height="905" rx="14" fill="#171b20"/>
+<text x="38" y="53" font-size="22" fill="#ffab65" font-weight="700" text-anchor="start">02</text>
+<text x="92" y="54" font-size="27" fill="#f8f6f0" font-weight="700" text-anchor="start">用户与 Agent 如何接力</text>
+<text x="826" y="51" font-size="16" fill="#b8c3cc" font-weight="700" text-anchor="end">MAP MAKER</text>
+<circle cx="850.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="853.5" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="853.5" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="857.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="857.0" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="857.0" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="860.5" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="860.5" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="860.5" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="860.5" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="41.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="864.0" cy="37.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="867.5" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="867.5" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="867.5" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="867.5" cy="44.5" fill="#697882" r="1.3"/>
+<circle cx="871.0" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="871.0" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="871.0" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="874.5" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="874.5" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="878.0" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="881.5" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="881.5" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="885.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="885.0" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="885.0" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="888.5" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="888.5" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="888.5" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="888.5" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="892.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="892.0" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="892.0" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="892.0" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="892.0" cy="41.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="41.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="895.5" cy="37.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="55.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="51.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="48.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="44.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="41.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="37.5" fill="#f8f6f0" r="1.3"/>
+<circle cx="899.0" cy="34.0" fill="#f8f6f0" r="1.3"/>
+<circle cx="902.5" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="902.5" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="902.5" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="902.5" cy="44.5" fill="#697882" r="1.3"/>
+<circle cx="902.5" cy="41.0" fill="#697882" r="1.3"/>
+<circle cx="902.5" cy="37.5" fill="#697882" r="1.3"/>
+<circle cx="906.0" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="906.0" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="906.0" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="906.0" cy="44.5" fill="#697882" r="1.3"/>
+<circle cx="906.0" cy="41.0" fill="#697882" r="1.3"/>
+<circle cx="909.5" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="909.5" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="909.5" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="909.5" cy="44.5" fill="#697882" r="1.3"/>
+<circle cx="913.0" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="913.0" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="913.0" cy="48.0" fill="#697882" r="1.3"/>
+<circle cx="916.5" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="916.5" cy="51.5" fill="#697882" r="1.3"/>
+<circle cx="920.0" cy="55.0" fill="#697882" r="1.3"/>
+<circle cx="871" cy="28" fill="#ffab65" r="4"/>
+<path d="M38 80H922" fill="none" stroke="#343d45" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 125V395" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="138" y="106" width="112" height="40" rx="6" fill="#362c24"/>
+<text x="194" y="134" font-size="21" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<circle cx="278" cy="126" fill="#ffab65" r="4"/>
+<text x="308" y="134" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">提出制图需求，确定地图范围</text>
+<rect x="138" y="160" width="112" height="40" rx="6" fill="#1c3636"/>
+<text x="194" y="188" font-size="21" fill="#8ed6cd" font-weight="700" text-anchor="middle">Agent</text>
+<circle cx="278" cy="180" fill="#8ed6cd" r="4"/>
+<text x="308" y="188" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">收集 DEM、水系、地名、山峰和景区数据</text>
+<rect x="138" y="214" width="112" height="40" rx="6" fill="#362c24"/>
+<text x="194" y="242" font-size="21" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<circle cx="278" cy="234" fill="#ffab65" r="4"/>
+<text x="308" y="242" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">审阅平面校对图，提供配色参考</text>
+<rect x="138" y="268" width="112" height="40" rx="6" fill="#1c3636"/>
+<text x="194" y="296" font-size="21" fill="#8ed6cd" font-weight="700" text-anchor="middle">Agent</text>
+<circle cx="278" cy="288" fill="#8ed6cd" r="4"/>
+<text x="308" y="296" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">在 ArcGIS Pro 中调色，分层导出素材</text>
+<rect x="138" y="322" width="112" height="40" rx="6" fill="#362c24"/>
+<text x="194" y="350" font-size="21" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<circle cx="278" cy="342" fill="#ffab65" r="4"/>
+<text x="308" y="350" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">在 MapMaker 中调整镜头、灯光与地形</text>
+<rect x="138" y="376" width="112" height="40" rx="6" fill="#362c24"/>
+<text x="194" y="404" font-size="21" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<circle cx="278" cy="396" fill="#ffab65" r="4"/>
+<text x="308" y="404" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">确认最终画面，保存对应预设</text>
+<path d="M278 400V444H712 M278 444H248" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 444 V468" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243 463 l5 6 5 -6" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="45" y="475" width="406" height="94" rx="9" fill="#232a31"/>
+<text x="248" y="509" font-size="20" fill="#8ed6cd" font-weight="700" text-anchor="middle">Agent</text>
+<text x="248" y="547" font-size="22" fill="#f8f6f0" font-weight="700" text-anchor="middle">生成透视水系与点位 SVG</text>
+<path d="M248 569V594" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M712 444 V468" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 463 l5 6 5 -6" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="509" y="475" width="406" height="94" rx="9" fill="#232a31"/>
+<text x="712" y="509" font-size="20" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<text x="712" y="547" font-size="22" fill="#f8f6f0" font-weight="700" text-anchor="middle">设计 Illustrator 样式板</text>
+<path d="M712 569V594" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 594H712 M278 594V757" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="138" y="613" width="112" height="40" rx="6" fill="#1c3636"/>
+<text x="194" y="641" font-size="21" fill="#8ed6cd" font-weight="700" text-anchor="middle">Agent</text>
+<circle cx="278" cy="633" fill="#8ed6cd" r="4"/>
+<text x="308" y="641" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">合成图层、标注排版，检查印刷可读性</text>
+<rect x="138" y="670" width="112" height="40" rx="6" fill="#362c24"/>
+<text x="194" y="698" font-size="21" fill="#ffab65" font-weight="700" text-anchor="middle">用户</text>
+<circle cx="278" cy="690" fill="#ffab65" r="4"/>
+<text x="308" y="698" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">在 Illustrator 中进行最终艺术微调</text>
+<rect x="138" y="727" width="112" height="40" rx="6" fill="#1c3636"/>
+<text x="194" y="755" font-size="21" fill="#8ed6cd" font-weight="700" text-anchor="middle">Agent</text>
+<circle cx="278" cy="747" fill="#8ed6cd" r="4"/>
+<text x="308" y="755" font-size="22" fill="#f8f6f0" font-weight="400" text-anchor="start">完成印前检查、批量出图与工程归档</text>
+<path d="M278 751V787H480" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480 787 V811" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475 806 l5 6 5 -6" fill="none" stroke="#697882" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="860" font-size="26" fill="#f8f6f0" font-weight="700" text-anchor="middle">正式交付</text>
+</g></svg>
